@@ -1,21 +1,21 @@
-# Especificações do hardware utilizado no projeto
+# Hardware utilizado no projeto
 
-**Servidor:**
+# Servidor:
 * Processador x;
 * RAM x;
 * Disco x;
 * SO x;
 
-**Cliente:**
+# Cliente:
 * Processador x;
 * RAM x;
 * Disco x;
 * SO x;
 
-**Especificações da rede:**
+# Especificações da rede:
 * Cabeada/Sem fio;
 * Roteador x;
 * Velocidade x;
 
-**Demais especificações:**
+# Demais especificações:
 
