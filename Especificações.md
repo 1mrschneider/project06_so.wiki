@@ -1,21 +1,22 @@
 # Hardware utilizado no projeto
+> Foram utilizados dois computadores no projeto (cliente e servidor) e um roteador.
 
-# Servidor:
+# Servidor
 * Processador x;
 * RAM x;
 * Disco x;
-* SO x;
+* SO x.
 
-# Cliente:
+# Cliente
 * Processador x;
 * RAM x;
 * Disco x;
-* SO x;
+* SO x.
 
-# Especificações da rede:
+# Especificações da rede
 * Cabeada/Sem fio;
 * Roteador x;
-* Velocidade x;
+* Velocidade x.
 
 # Demais especificações:
-
+* Blablabla;
