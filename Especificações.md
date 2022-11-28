@@ -18,5 +18,5 @@
 * Roteador x;
 * Velocidade x.
 
-# Demais especificações:
+# Demais especificações
 * Blablabla;
