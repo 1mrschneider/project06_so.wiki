@@ -48,5 +48,5 @@ Desta forma a pasta terá leitura e escrita com atualização automática.
 > 
 > `no_subtree_check`: essa opção impede a verificação de subárvore, que é um processo onde o host deve verificar se o arquivo está de fato disponível na árvore exportada para cada pedido. Isso pode causar muitos problemas quando um arquivo é renomeado enquanto o cliente tem ele aberto. Em quase todos os casos, é melhor desativar a verificação de subárvore.
 > 
-> `no_root_squash`: por padrão, o NFS traduz as solicitações de um usuário root remotamente como um usuário sem privilégios no servidor. Isso foi usado como medida de segurança para evitar que uma conta root no cliente utilize o sistema de arquivos do host como root. A opção `no_root_squash` desativa esse comportamento para certos compartilhamentos.
+> `no_root_squash`: por padrão, o NFS traduz as solicitações de um usuário root remotamente como um usuário sem privilégios no servidor. Isso foi usado como medida de segurança para evitar que uma conta root no cliente utilize o sistema de arquivos do host como root. A opção `no_root_squash` desativa esse comportamento para certos compartilhamentos. teste
 
