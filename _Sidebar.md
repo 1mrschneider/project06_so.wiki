@@ -2,6 +2,8 @@
 
 * **[📖 Introdução](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%96-Introdu%C3%A7%C3%A3o)**
 
+* **[💻 Hardware utilizado](https://github.com/1mrschneider/project06_so/wiki/Especifica%C3%A7%C3%B5es)**
+
 * **[⚙️ Pré-requisitos](https://github.com/1mrschneider/project06_so/wiki/%E2%9A%99%EF%B8%8F-Pr%C3%A9-requisitos)**
 
 * **[💾 Configuração do SERVIDOR](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BE-Configura%C3%A7%C3%A3o-do-SERVIDOR)**
