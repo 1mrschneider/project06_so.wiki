@@ -1,6 +1,9 @@
 * **[🔎  Sobre](https://github.com/1mrschneider/project06_so/wiki#-sobre)**
+
 * **[📖 Introdução](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%96-Introdu%C3%A7%C3%A3o)**
+
 * **[⚙️ Pré-requisitos](https://github.com/1mrschneider/project06_so/wiki/%E2%9A%99%EF%B8%8F-Pr%C3%A9-requisitos)**
+
 * **[💾 Configuração do SERVIDOR](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BE-Configura%C3%A7%C3%A3o-do-SERVIDOR)**
   * **[1. Instalação do pacote `nfs-kernel-server`](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BE-Configura%C3%A7%C3%A3o-do-SERVIDOR#1-no-computador-destinado-ao-servidor-instale-o-pacote-nfs-kernel-server-ele-permitir%C3%A1-que-voc%C3%AA-compartilhe-seus-diret%C3%B3rios)**
   * **[2. Criando o diretório para compartilhamento](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BE-Configura%C3%A7%C3%A3o-do-SERVIDOR#2-crie-o-diret%C3%B3rio-de-compartilhamento-no-servidor)**
