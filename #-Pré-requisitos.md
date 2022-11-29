@@ -1,4 +1,3 @@
-## Pré-requisitos
 Foram utilizados dois computadores neste guia, um deles compartilhando seu sistema de arquivos com o outro, para reproduzir este cenário você precisará de dois computadores com: 
 * Ubuntu 22.04.1 LTS (Jammy Jellyfish);
 * Usuário com privilégios sudo; 
