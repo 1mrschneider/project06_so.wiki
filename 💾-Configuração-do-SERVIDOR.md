@@ -1,5 +1,5 @@
 # Instalando os componentes necessários
-#### 1. No computador destinado ao `servidor` instale o pacote `nfs-kernel-server`, ele permitirá que você compartilhe seus diretórios.
+### 1. No computador destinado ao `servidor` instale o pacote `nfs-kernel-server`, ele permitirá que você compartilhe seus diretórios.
 **Faça a instalação com o comando:**
 
     sudo apt install nfs-kernel-server
@@ -7,7 +7,7 @@
 Você deve obter esta saída no terminal: **PRINT DA TELA**
 > Recomendamos que você atualize seu índice de pacotes local antes da instalação, faça isso com o comando `sudo apt-update`
 
-#### 2. Crie o diretório de compartilhamento no `servidor`
+### 2. Crie o diretório de compartilhamento no `servidor`
 Compartilharemos um diretório no computador destinado ao `servidor`, caso deseje compartilhar mais de um diretório basta repetir os passos deste tópico com demais diretórios.
 
 **Crie o diretório com o comando:**
@@ -15,10 +15,38 @@ Compartilharemos um diretório no computador destinado ao `servidor`, caso desej
     sudo mkdir /intranet
 
 Com esse comando você está criando um diretório chamado `intranet` na sua pasta pessoal do Ubuntu.
+Você deve obter esta saída no terminal: **PRINT DA TELA**
 
-> OBS: Os diretórios montados via NFS não fazem parte do sistema no qual eles estão montados. Por padrão, o servidor NFS recusa a executar operações que requerem privilégios de superusuário. Esta restrição padrão significa que os superusuários no `cliente` não podem gravar arquivos como root, reatribuir a posse, ou executar quaisquer outras tarefas de superusuário na montagem NFS.
+> Como estamos criando o diretório com o comando `sudo`, o mesmo pertence ao usuário root do `servidor`. 
+
+OBS: Os diretórios montados via NFS não fazem parte do sistema no qual eles estão montados. Por padrão, o servidor NFS recusa a executar operações que requerem privilégios de superusuário. Esta restrição padrão significa que os superusuários no `cliente` não podem gravar arquivos como root, reatribuir a posse, ou executar quaisquer outras tarefas de superusuário na montagem NFS. No entanto, existem usuários confiáveis no sistema `cliente` que precisam realizar essas ações no sistema de arquivos montado, mas não precisam de acesso de superusuário no `servidor`. Você pode configurar o servidor NFS para que permita isso, embora essa ação introduza um elemento de risco, pois esse usuário poderia obter acesso root todo o sistema de host.
+
+### 3. Configurando as exportações NFS no `servidor`
+Em seguida acesse o arquivo de configuração do NFS para configurar o compartilhamento desses recursos.
+**No computador `servidor`, abra o arquivo `/etc/exports` em seu editor de texto com privilégios root usando o comando abaixo:**
+
+    sudo nano /etc/exports
+
+Você deve obter esta saída no terminal: **PRINT DA TELA**
+> Ao abrir o arquivo você verá comentários mostrando a estrutura geral de cada linha de configuração. A sintaxe é a seguinte:
 > 
-> No entanto, existem usuários confiáveis no sistema `cliente` que precisam realizar essas ações no sistema de arquivos montado, mas não precisam de acesso de superusuário no `servidor`. Você pode configurar o servidor NFS para que permita isso, embora essa ação introduza um elemento de risco, pois esse usuário poderia obter acesso root todo o sistema de host.
+> `directory_to_share`    `client`(`share_option1`,`...`,`share_optionN`)
 
-#### 3. 
+**Crie uma linha para cada um dos diretórios que planeja compartilhar. Certifique-se de trocar o espaço reservado `cliente_ip` mostrado pelo seu endereço IP:**
+
+    /intranet `cliente_ip`(rw,sync,no_subtree_check,no_root_squash)
+
+Você deve obter esta saída no terminal: **PRINT DA TELA**
+
+Desta forma a pasta terá leitura e escrita com atualização automática.
+
+> Aqui está uma lista do que cada uma dessas opções significa (você pode configurar seus diretórios de acordo com suas preferências):
+> 
+> `rw`: essa opção fornece ao computador do cliente tanto o acesso à leitura quanto gravação no volume.
+> 
+> `sync`: essa opção obriga o NFS a gravar alterações no disco antes de responder. Isso resulta em um ambiente mais estável e consistente, uma vez que a resposta reflete o estado real do volume remoto. No entanto, isso também reduz a velocidade das operações de arquivos.
+> 
+> `no_subtree_check`: essa opção impede a verificação de subárvore, que é um processo onde o host deve verificar se o arquivo está de fato disponível na árvore exportada para cada pedido. Isso pode causar muitos problemas quando um arquivo é renomeado enquanto o cliente tem ele aberto. Em quase todos os casos, é melhor desativar a verificação de subárvore.
+> 
+> `no_root_squash`: por padrão, o NFS traduz as solicitações de um usuário root remotamente como um usuário sem privilégios no servidor. Isso foi usado como medida de segurança para evitar que uma conta root no cliente utilize o sistema de arquivos do host como root. A opção `no_root_squash` desativa esse comportamento para certos compartilhamentos.
 
