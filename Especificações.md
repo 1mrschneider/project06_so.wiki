@@ -2,23 +2,28 @@
 > Foram utilizados dois computadores no projeto (cliente e servidor) e um roteador.
 
 # Servidor
-* Modelo: Lenovo Thinkpad X;
+* Modelo: Lenovo Thinkpad E470;
 * Processador: Intel Core i3 6006U (2GHz);
-* Memória RAM: 2x 4GB DDR4 (2400MHz);
-* Armazenamento: 512GB (SATA/SSD);
+* Memória RAM: 2x 4GB DDR4 (2133MHz);
+* Armazenamento: 512GB (SATA/SSD Kingspec P3-512);
+* Rede cabeada: Realtek PCIe GbE Family Controller (10/100/1000);
+* Rede Wireless: Qualcomm Atheros QCA9377 Wireless Network Adapter (2.4GHz/5GHz);
 * SO: Ubuntu 22.04.1 LTS (Jammy Jellyfish).
+
 
 # Cliente
 * Modelo: Positivo Stilo XCI7660;
 * Processador: Intel Core i3 6006U (2GHz);
 * Memória RAM: 1x 4GB DDR3 (1600MHz);
 * Armazenamento: 1TB (SATA/HDD);
+* Rede cabeada: Realtek PCIe GbE Family Controller (10/100/1000);
+* Rede Wireless: Qualcomm Atheros QCA9377 Wireless Network Adapter (2.4GHz/5GHz);
 * SO: Ubuntu 22.04.1 LTS (Jammy Jellyfish).
 
 # Especificações da rede
-* Cabeada/Sem fio;
-* Roteador x;
-* Velocidade x.
+* Roteador: tp-link Acher C5 W;
+* Portas: 4x LAN 1000Mbps / 1x WAN 1000Mbps;
+* Rede wireless: Dual band (2.4GHz/5GHz);
 
 # Demais especificações
-* Blablabla;
+* Cabo de rede: CAT 5.
