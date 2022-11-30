@@ -2,7 +2,7 @@
 
 * **[📖 Introdução](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%96-Introdu%C3%A7%C3%A3o)**
 
-* **[💻 Hardware utilizado](https://github.com/1mrschneider/project06_so/wiki/Hardware-utilizado-no-projeto)**
+* **[💻 Hardware utilizado](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto)**
 
 * **[⚙️ Pré-requisitos](https://github.com/1mrschneider/project06_so/wiki/%E2%9A%99%EF%B8%8F-Pr%C3%A9-requisitos)**
 
