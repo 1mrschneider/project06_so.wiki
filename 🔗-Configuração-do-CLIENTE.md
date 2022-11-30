@@ -91,4 +91,4 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
 
 Você deve obter esta saída no terminal: **PRINT DA TELA**
 
-# Tudo pronto! 😁 
+# Tudo pronto! Confira nossos testes [aqui](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes) 😁 
