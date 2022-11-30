@@ -25,7 +25,7 @@ OBS: Os diretórios montados via NFS não fazem parte do sistema no qual eles es
 ### 3. Configurando as exportações NFS no `servidor`
 Em seguida, acesse o arquivo de configuração do NFS para configurar o compartilhamento desses recursos.
 
-**No computador `servidor`, abra o arquivo `/etc/exports` em seu editor de texto com privilégios root usando o comando abaixo:**
+**No `servidor`, abra o arquivo `/etc/exports` em seu editor de texto com privilégios root usando o comando abaixo:**
 
     sudo nano /etc/exports
 
@@ -34,7 +34,7 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
 > 
 > `directory_to_share`    `client`(`share_option1`,`...`,`share_optionN`)
 
-**Crie uma linha para cada um dos diretórios que planeja compartilhar. Certifique-se de trocar o espaço reservado `cliente_ip` mostrado pelo seu endereço IP:**
+**Crie uma linha para cada um dos diretórios que planeja compartilhar. Certifique-se de trocar o espaço reservado `cliente_ip` pelo endereço IP correspondente ao `cliente`:**
 
     /intranet `cliente_ip`(rw,sync,no_subtree_check,no_root_squash)
 
