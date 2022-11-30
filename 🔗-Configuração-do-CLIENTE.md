@@ -6,7 +6,10 @@
 
     sudo apt install nfs-common
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal: 
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/notebook-install_nfs_common.png|alttext=Instalação do pacote nfs-common]]
+
 > Recomendamos que você atualize seu índice de pacotes local antes da instalação, faça isso com o comando `sudo apt-update`
 
 ### 2. Crie o diretório de acesso no `cliente`
@@ -18,7 +21,9 @@ Para tornar os compartilhamentos remotos disponíveis no `cliente`, precisamos m
 
 Com esse comando, você está criando um diretório chamado `/media/intranet` na pasta raíz do Ubuntu.
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/notebook-mkdir_intranet.png|alttext=Criação da pasta /media/intranet]]
 
 > Como estamos criando o diretório com o comando `sudo`, o mesmo pertence ao usuário root do `servidor`. 
 
@@ -31,7 +36,10 @@ Após criar o diretório podemos montar ele usando o endereço IP do nosso `serv
 
     sudo mount servidor_ip:/intranet /media/intranet
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal: 
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/sudo_mount_intranet2.png|alttext=Montagem na pasta /media/intranet]]
+
 > Lembre-se de substituir `servidor_ip` pelo endereço IP correspondente ao `servidor`.
 
 > Esse comando montará o diretório de compartilhamento do `servidor` no `cliente`. 
@@ -40,7 +48,9 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
 
     df -h
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/df-h.png|alttext = Uso do comando df -h]]
 
 ### 4. Montando os diretórios remotos do NFS durante a inicialização do sistema
 Para montar os compartilhamentos NFS remotos automaticamente na inicialização adicione-os ao arquivo `/etc/fstab` no `cliente`.
@@ -49,13 +59,18 @@ Para montar os compartilhamentos NFS remotos automaticamente na inicialização 
 
     sudo nano /etc/fstab
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal: 
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/notebook-etc_fstab_vazio.png|alttext = Arquivo /etc/fstab]]
 
 **Adicione uma linha para cada diretório de compartilhamento. Elas se parecerão com isto:**
 
     servidor_ip:/intranet /media/intranet nfs rw 0 0
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Exemplo de configuração:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/notebook-etc_fstab_vazio.png|alttext = Após a edição do arquivo /etc/fstab]]
+
 > Após isso o cliente irá montar automaticamente as partições remotas na inicialização do sistema, embora possa levar algum tempo para estabelecer a conexão e para que os compartilhamentos fiquem disponíveis.
 
 ### 5. Testando o acesso NFS
