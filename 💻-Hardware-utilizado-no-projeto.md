@@ -6,9 +6,8 @@
 * Memória RAM: 2x 4GB DDR4 (2133MHz);
 * Armazenamento: 512GB (SATA/SSD Kingspec P3-512);
 * Rede cabeada: Realtek PCIe GbE Family Controller (10/100/1000);
-* Rede Wireless: Qualcomm Atheros QCA9377 Wireless Network Adapter (802.11ac);
+* Rede wireless: Qualcomm Atheros QCA9377 Wireless Network Adapter (802.11ac);
 * SO: Ubuntu 22.04.1 LTS (Jammy Jellyfish).
-
 
 ## Especificações do Cliente
 * Modelo: Positivo Stilo XCI7660;
@@ -20,9 +19,9 @@
 * SO: Ubuntu 22.04.1 LTS (Jammy Jellyfish).
 
 ## Especificações da rede
-* Roteador: tp-link Acher C5 W;
-* Portas: 4x LAN 1000Mbps / 1x WAN 1000Mbps;
-* Rede wireless: Dual band (2.4GHz/5GHz);
+* Roteador: TP-Link Archer C5 W;
+   * Portas: 4x LAN 1000Mbps / 1x WAN 1000Mbps;
+   * Rede wireless: Dual band (2.4GHz/5GHz);
 
 ## Demais especificações
 * Cabo de rede: CAT 5.
