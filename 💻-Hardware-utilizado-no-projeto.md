@@ -1,8 +1,6 @@
-# Especificações
+# Foram utilizados dois computadores no projeto (cliente e servidor) e um roteador.
 
-### Foram utilizados dois computadores no projeto (cliente e servidor) e um roteador.
-
-# Servidor
+## Especificações do Servidor
 * Modelo: Lenovo Thinkpad E470;
 * Processador: Intel Core i3 6006U (2GHz);
 * Memória RAM: 2x 4GB DDR4 (2133MHz);
@@ -12,7 +10,7 @@
 * SO: Ubuntu 22.04.1 LTS (Jammy Jellyfish).
 
 
-# Cliente
+## Especificações do Cliente
 * Modelo: Positivo Stilo XCI7660;
 * Processador: Intel Core i3 6006U (2GHz);
 * Memória RAM: 1x 4GB DDR3 (1600MHz);
@@ -21,10 +19,10 @@
 * Rede Wireless: Intel® Dual Band Wireless-AC 3160 (802.11ac);
 * SO: Ubuntu 22.04.1 LTS (Jammy Jellyfish).
 
-# Especificações da rede
+## Especificações da rede
 * Roteador: tp-link Acher C5 W;
 * Portas: 4x LAN 1000Mbps / 1x WAN 1000Mbps;
 * Rede wireless: Dual band (2.4GHz/5GHz);
 
-# Demais especificações
+## Demais especificações
 * Cabo de rede: CAT 5.
