@@ -24,6 +24,7 @@ OBS: Os diretórios montados via NFS não fazem parte do sistema no qual eles es
 
 ### 3. Configurando as exportações NFS no `servidor`
 Em seguida, acesse o arquivo de configuração do NFS para configurar o compartilhamento desses recursos.
+
 **No computador `servidor`, abra o arquivo `/etc/exports` em seu editor de texto com privilégios root usando o comando abaixo:**
 
     sudo nano /etc/exports
