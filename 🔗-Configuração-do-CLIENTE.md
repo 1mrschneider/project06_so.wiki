@@ -69,7 +69,7 @@ Você deve obter esta saída no terminal:
 
 Exemplo de configuração:
 
-[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/notebook-etc_fstab_vazio.png|alttext = Após a edição do arquivo /etc/fstab]]
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/notebook-etc_fstab_cheio.png|alttext = Após a edição do arquivo /etc/fstab]]
 
 > Após isso o cliente irá montar automaticamente as partições remotas na inicialização do sistema, embora possa levar algum tempo para estabelecer a conexão e para que os compartilhamentos fiquem disponíveis.
 
@@ -82,13 +82,17 @@ Faça isso com o comando:
 
 > Esse comando cria um arquivo no diretório compartilhado `/media/intranet` chamado `arquivo.test`
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/sudo_touch.png|alttext=Criação do arquivo com o comando touch]]
 
 **Verifique a posse do arquivo com o comando:**
 
     ls -l /media/intranet/arquivo.test
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/ls-l.png|alttext=Permissões do arquivo com ls -l]]
 
 ### 6. Desmontando um compartilhamento NFS
 Caso não queira mais que o diretório remoto esteja montado no `cliente`, você pode desmontá-lo e ele erá removido da estrutura de diretórios do compartilhamento.
@@ -97,13 +101,18 @@ Caso não queira mais que o diretório remoto esteja montado no `cliente`, você
 
     sudo umount /media/intranet
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal: 
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/unmount_intranet.png|alttext=Desmontando a pasta /media/intranet]]
+
 > Esse comando irá desmontar o diretório de compartilhamento do `servidor` no `cliente`. 
 
 **Verifique se ele foi desmontado com sucesso. Faça isso com um comando `df -h`:**
 
     df -h
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/df-h_unmount.png|alttext=Comando após desmontar]]
 
 # Tudo pronto! Confira nossos testes [aqui](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes) 😁 
