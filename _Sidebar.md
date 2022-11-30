@@ -3,6 +3,10 @@
 * **[📖 Introdução](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%96-Introdu%C3%A7%C3%A3o)**
 
 * **[💻 Hardware utilizado](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto)**
+  * **[Especificações do Servidor](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto#especifica%C3%A7%C3%B5es-do-servidor)**
+  * **[Especificações do Cliente](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto#especifica%C3%A7%C3%B5es-do-cliente)**
+  * **[Especificações da rede](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto#especifica%C3%A7%C3%B5es-da-rede)**
+  * **[Demais especificações](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto#demais-especifica%C3%A7%C3%B5es)**
 
 * **[⚙️ Pré-requisitos](https://github.com/1mrschneider/project06_so/wiki/%E2%9A%99%EF%B8%8F-Pr%C3%A9-requisitos)**
 
