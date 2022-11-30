@@ -11,6 +11,7 @@
   * **[2. Criando o diretório para compartilhamento](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BE-Configura%C3%A7%C3%A3o-do-SERVIDOR#2-crie-o-diret%C3%B3rio-de-compartilhamento-no-servidor)**
   * **[3. Configurando as exportações NFS no `servidor`](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BE-Configura%C3%A7%C3%A3o-do-SERVIDOR#3-configurando-as-exporta%C3%A7%C3%B5es-nfs-no-servidor)**
 
+* **[📊 Relatório dos dados](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-dos-dados)**
 
 * **[]()**
   * **[ ]()**
