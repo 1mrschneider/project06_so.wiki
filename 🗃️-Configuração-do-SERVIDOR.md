@@ -113,6 +113,6 @@ Como a imagem abaixo:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-nfs_kernel_server.png|alttext=Reinício do servidor NFS]]
 
-# Continue a configuração no lado `cliente`! 😎
+# Continue a configuração no [lado `cliente`](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE)! 😎
 
 
