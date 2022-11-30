@@ -90,3 +90,5 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
     df -h
 
 Você deve obter esta saída no terminal: **PRINT DA TELA**
+
+# Tudo pronto! 😁 
