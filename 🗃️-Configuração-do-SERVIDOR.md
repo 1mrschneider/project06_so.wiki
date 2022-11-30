@@ -34,7 +34,10 @@ Em seguida, acesse o arquivo de configuração do NFS para configurar o comparti
 
     sudo nano /etc/exports
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal: 
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-exports_vazio.png|alttext=Abrindo o arquivo /etc/exports]]
+
 > Ao abrir o arquivo você verá comentários mostrando a estrutura geral de cada linha de configuração. A sintaxe é a seguinte:
 > 
 > `directory_to_share`    `client`(`share_option1`,`...`,`share_optionN`)
@@ -68,7 +71,9 @@ Iremos **negar** as permissões para todos os clientes e em seguida, daremos per
 
     sudo nano /etc/hosts.deny
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-hosts_deny_vazio.png|alttext=Abrindo o arquivo /etc/hosts.deny]]
 
 **E adicione esta linha ao final do arquivo:**
 
@@ -86,7 +91,9 @@ Agora vamos dar as permissões para os `clientes` desejados
 
     sudo nano /etc/hosts.allow
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-hosts_allow_vazio.png|alttext=Abrindo o arquivo /etc/hosts.allow]]
 
 **E adicione esta linha ao final do arquivo:**
 
