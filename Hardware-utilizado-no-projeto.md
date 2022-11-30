@@ -1,5 +1,6 @@
-# Hardware utilizado no projeto
-> Foram utilizados dois computadores no projeto (cliente e servidor) e um roteador.
+# Especificações
+
+### Foram utilizados dois computadores no projeto (cliente e servidor) e um roteador.
 
 # Servidor
 * Modelo: Lenovo Thinkpad E470;
