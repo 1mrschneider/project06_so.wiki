@@ -13,6 +13,12 @@
   * **[4. Configurando permissões do diretório](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BE-Configura%C3%A7%C3%A3o-do-SERVIDOR#4-configurando-permiss%C3%B5es-do-diret%C3%B3rio)**
 
 * **[🔗 Configuração do CLIENTE](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE)**
+  * **[1. Instalação do pacote `nfs-common`](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#1-no-cliente-vamos-instalar-o-pacote-nfs-common-que-proporciona-funcionalidade-nfs-sem-incluir-os-componentes-de-servidor)**
+  * **[2. Crie o diretório de acesso no cliente](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#2-crie-o-diret%C3%B3rio-de-acesso-no-cliente)**
+  * **[3. Montando os diretórios no cliente](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#3-montando-os-diret%C3%B3rios-no-cliente)**
+  * **[4. Montando os diretórios remotos do NFS durante a inicialização do sistema](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#4-montando-os-diret%C3%B3rios-remotos-do-nfs-durante-a-inicializa%C3%A7%C3%A3o-do-sistema)**
+  * **[5. Testando o acesso NFS](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#5-testando-o-acesso-nfs)**
+  * **[6. Desmontando um compartilhamento NFS](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#6-desmontando-um-compartilhamento-nfs)**
 
 * **[📊 Relatório dos dados](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-dos-dados)**
 
