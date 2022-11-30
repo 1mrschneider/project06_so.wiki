@@ -24,7 +24,7 @@
   * **[5. Testando o acesso NFS](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#5-testando-o-acesso-nfs)**
   * **[6. Desmontando um compartilhamento NFS](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#6-desmontando-um-compartilhamento-nfs)**
 
-* **[📊 Relatório dos dados](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-dos-dados)**
+* **[📊 Relatório de testes](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes)**
 
 * **[]()**
   * **[ ]()**
