@@ -38,6 +38,8 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
 
     /intranet `cliente_ip`(rw,sync,no_subtree_check,no_root_squash)
 
+> Quando terminar de fazer as alterações no arquivo, salve com `CTRL + O` e feche com `CTRL + X`.
+ 
 Você deve obter esta saída no terminal: **PRINT DA TELA**
 
 Desta forma a pasta terá leitura e escrita com atualização automática.
@@ -65,6 +67,8 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
 
     ALL: portmap, lockd, mountd, rquotad
 
+> Quando terminar de fazer as alterações no arquivo, salve com `CTRL + O` e feche com `CTRL + X`.
+ 
 Como a imagem abaixo:
 
 Você deve obter esta saída no terminal: **PRINT DA TELA**
@@ -81,8 +85,18 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
 
     cliente_ip: portmap, lockd, mountd, rquotad
 
+> Quando terminar de fazer as alterações no arquivo, salve com `CTRL + O` e feche com `CTRL + X`. 
+
 > Lembre-se de substituir `cliente_ip` pelo endereço IP correspondente ao `cliente`.
 
 Como a imagem abaixo:
 
 Você deve obter esta saída no terminal: **PRINT DA TELA**
+
+**Em seguida, para tornar os compartilhamentos disponíveis nos `clientes` que você configurou, reinicie o servidor NFS com o comando:**
+
+    sudo /etc/init.d/nfs-kernel-server restart
+
+# Continue a configuração no lado `cliente`!
+
+
