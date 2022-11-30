@@ -2,6 +2,7 @@
 
 * **[📖 Introdução](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%96-Introdu%C3%A7%C3%A3o)**
   * **[O que é NFS?](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%96-Introdu%C3%A7%C3%A3o#o-que-%C3%A9-nfs)**
+  * **[Intuito do guia](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%96-Introdu%C3%A7%C3%A3o#intuito-do-guia)**
 
 * **[💻 Hardware utilizado](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto)**
   * **[Especificações do Servidor](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto#especifica%C3%A7%C3%B5es-do-servidor)**
