@@ -51,3 +51,37 @@ Desta forma a pasta terá leitura e escrita com atualização automática.
 > 
 > `no_root_squash`: por padrão, o NFS traduz as solicitações de um usuário root remotamente como um usuário sem privilégios no servidor. Isso foi usado como medida de segurança para evitar que uma conta root no cliente utilize o sistema de arquivos do host como root. A opção `no_root_squash` desativa esse comportamento para certos compartilhamentos.
 
+### 4. Configurando permissões do diretório
+Iremos **negar** as permissões para todos os clientes e em seguida, daremos permissão apenas para o cliente desejado.
+
+**Acesse o arquivo `hosts.deny` com o comando:**
+
+    sudo nano /etc/hosts.deny
+
+Você deve obter esta saída no terminal: **PRINT DA TELA**
+
+**E adicione esta linha ao final do arquivo:**
+
+    ALL: portmap, lockd, mountd, rquotad
+
+Como a imagem abaixo:
+
+Você deve obter esta saída no terminal: **PRINT DA TELA**
+
+Agora vamos dar as permissões para os `clientes` desejados
+
+**Acesse o arquivo `hosts.allow` com o comando:**
+
+    sudo nano /etc/hosts.allow
+
+Você deve obter esta saída no terminal: **PRINT DA TELA**
+
+**E adicione esta linha ao final do arquivo:**
+
+    cliente_ip: portmap, lockd, mountd, rquotad
+
+> Lembre-se de substituir `cliente_ip` pelo endereço IP correspondente ao `cliente`.
+
+Como a imagem abaixo:
+
+Você deve obter esta saída no terminal: **PRINT DA TELA**
