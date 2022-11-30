@@ -7,7 +7,7 @@
 * Memória RAM: 2x 4GB DDR4 (2133MHz);
 * Armazenamento: 512GB (SATA/SSD Kingspec P3-512);
 * Rede cabeada: Realtek PCIe GbE Family Controller (10/100/1000);
-* Rede Wireless: Qualcomm Atheros QCA9377 Wireless Network Adapter (2.4GHz/5GHz);
+* Rede Wireless: Qualcomm Atheros QCA9377 Wireless Network Adapter (802.11ac);
 * SO: Ubuntu 22.04.1 LTS (Jammy Jellyfish).
 
 
@@ -15,9 +15,9 @@
 * Modelo: Positivo Stilo XCI7660;
 * Processador: Intel Core i3 6006U (2GHz);
 * Memória RAM: 1x 4GB DDR3 (1600MHz);
-* Armazenamento: 1TB (SATA/HDD);
-* Rede cabeada: Realtek PCIe GbE Family Controller (10/100/1000);
-* Rede Wireless: Qualcomm Atheros QCA9377 Wireless Network Adapter (2.4GHz/5GHz);
+* Armazenamento: 1TB (SATA/HDD WDC WD10JPVX-22J);
+* Rede cabeada: Realtek RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller (10/100/1000);
+* Rede Wireless: Intel® Dual Band Wireless-AC 3160 (802.11ac);
 * SO: Ubuntu 22.04.1 LTS (Jammy Jellyfish).
 
 # Especificações da rede
