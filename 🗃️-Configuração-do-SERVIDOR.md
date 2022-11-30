@@ -4,8 +4,11 @@
 
     sudo apt install nfs-kernel-server
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
-> Recomendamos que você atualize seu índice de pacotes local antes da instalação, faça isso com o comando `sudo apt-update`
+Você deve obter esta saída no terminal: 
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-install_nfs_kernel_server.png|alt=Instalação do pacote nfs-kernel-server]]
+
+> Recomendamos que você atualize seu índice de pacotes local antes da instalação, faça isso com o comando `sudo apt update`
 
 ### 2. Crie o diretório de compartilhamento no `servidor`
 Compartilharemos um diretório no `servidor`. Caso deseje compartilhar mais de um diretório, basta repetir os passos deste tópico com os demais diretórios.
@@ -16,7 +19,9 @@ Compartilharemos um diretório no `servidor`. Caso deseje compartilhar mais de u
 
 Com esse comando, você está criando um diretório chamado `intranet` na pasta raíz do Ubuntu.
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-mkdir_intranet.png|alt=Criação da pasta /intranet]]
 
 > Como estamos criando o diretório com o comando `sudo`, o mesmo pertence ao usuário root do `servidor`. 
 
@@ -40,7 +45,9 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
 
 > Quando terminar de fazer as alterações no arquivo, salve com `CTRL + O` e feche com `CTRL + X`.
  
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+Você deve obter esta saída no terminal: 
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-etc_exports.png|alttext=Edição do arquivo /etc/exports]]
 
 Desta forma a pasta terá leitura e escrita com atualização automática.
 
@@ -71,7 +78,7 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
  
 Como a imagem abaixo:
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-hosts_deny.png|alttext=Configuração do arquivo /etc/hosts.deny]]
 
 Agora vamos dar as permissões para os `clientes` desejados
 
@@ -91,11 +98,13 @@ Você deve obter esta saída no terminal: **PRINT DA TELA**
 
 Como a imagem abaixo:
 
-Você deve obter esta saída no terminal: **PRINT DA TELA**
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-hosts_allow.png|alttext=Configuração do arquivo /etc/hosts.allow]]
 
 **Em seguida, para tornar os compartilhamentos disponíveis nos `clientes` que você configurou, reinicie o servidor NFS com o comando:**
 
     sudo /etc/init.d/nfs-kernel-server restart
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-nfs_kernel_server.png|alttext=Reinício do servidor NFS]]
 
 # Continue a configuração no lado `cliente`! 😎
 
