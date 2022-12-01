@@ -67,6 +67,8 @@ Você deve obter esta saída no terminal:
 
     servidor_ip:/intranet /media/intranet nfs rw 0 0
 
+> Lembre-se de substituir `servidor_ip` pelo endereço IP correspondente ao `servidor`.
+
 Exemplo de configuração:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/notebook-etc_fstab_cheio.png|alttext = Após a edição do arquivo /etc/fstab]]
@@ -78,7 +80,7 @@ Após configurar tudo, podemos testar o sistema gravando um arquivo no diretóri
 
 Faça isso com o comando:
 
-    sudo touch /media/intranet/`arquivo.test`
+    sudo touch /media/intranet/arquivo.test
 
 > Esse comando cria um arquivo no diretório compartilhado `/media/intranet` chamado `arquivo.test`
 
