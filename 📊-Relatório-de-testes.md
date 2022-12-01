@@ -2,8 +2,8 @@
 ### NOTA: Todos os arquivos utilizados nos testes encontram-se no diretório `/project06_so/Arquivos/` deste repositório. 
 > ### Você pode acessá-los clicando [aqui](https://github.com/1mrschneider/project06_so/tree/main/Arquivos).
 
-# Dados 1
+### Conexão cabeada GbE (10/100/1000)
 
-# Dados 2
+### Conexão Wi-Fi 5GHz
 
-# Dados 3
+### Conexão Wi-Fi 2.4GHz
