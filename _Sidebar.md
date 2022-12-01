@@ -27,9 +27,13 @@
   * **[6. Desmontando um compartilhamento NFS](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%94%97-Configura%C3%A7%C3%A3o-do-CLIENTE#6-desmontando-um-compartilhamento-nfs)**
 
 * **[📊 Relatório de testes](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes)**
-  * **[Testes de cópia entre `servidor` e `cliente`](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#testes-de-c%C3%B3pia-entre-servidor-e-cliente)**
+  * **[Cópia de arquivos entre `servidor` e `cliente`](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#c%C3%B3pia-de-arquivos-entre-servidor-e-cliente)**
+      * **[Conexão cabeada GbE (10/100/1000)](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#conex%C3%A3o-cabeada-gbe-101001000)**
+      * **[Conexão Wi-Fi 5GHz](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#conex%C3%A3o-wi-fi-5ghz)**
+      * **[Conexão Wi-Fi 2.4GHz](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#conex%C3%A3o-wi-fi-24ghz)**
 
 * **[]()**
   * **[ ]()**
+      * **[ ]()**
 
 
