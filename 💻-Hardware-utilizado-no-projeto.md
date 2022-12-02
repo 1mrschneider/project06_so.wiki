@@ -20,8 +20,8 @@
 
 ## Especificações da rede
 * Roteador: TP-Link Archer C5 W;
-   * Portas: 4x LAN 1000Mbps / 1x WAN 1000Mbps;
-   * Rede wireless: Dual band (2.4GHz/5GHz);
+   * Portas: 4x LAN 1000 Mbps / 1x WAN 1000 Mbps;
+   * Rede wireless: Dual band (2.4 GHz, 5 GHz);
 
 ## Demais especificações
 * Cabo de rede: CAT 5.
