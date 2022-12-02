@@ -108,7 +108,6 @@ Tempo de execução do comando: 530,393 s
 Velocidade de transferência: 10,50 MB/s\
 Tempo de execução do comando: 908,416 s
 
-
 ## Testes de transferência via conexão Wi-Fi (5.0 GHz)
 
 Seguindo os testes com o padrão mais recente de Wi-Fi:
@@ -162,6 +161,57 @@ Tempo de execução do comando: 182,327 s
 Velocidade de transferência: 26,87 MB/s\
 Tempo de execução do comando: 354,963 s
 
+## Testes de transferência via conexão cabeada Gigabit e cabo Cat5
 
-##Testes de transferência via conexão cabeada Gigabit e cabo Cat5
+## Testes de transferência via conexão cabeada Gigabit e cabo Cat5
 
+Por fim, os testes com a conexão cabeada
+
+### `arquivo1MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-1M.png|alttext = Transferência do arquivo de 1 MB]]
+
+Velocidade de transferência: 115,30 MB/s\
+Tempo de execução do comando: 209 ms
+
+### `arquivo10MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-10M.png|alttext = Transferência do arquivo de 10 MB]]
+
+Velocidade de transferência: 96,99 MB/s\
+Tempo de execução do comando: 159 ms
+
+### `arquivo50MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-50M.png|alttext = Transferência do arquivo de 50 MB]]
+
+Velocidade de transferência: 97,65 MB/s\
+Tempo de execução do comando: 547 ms
+
+### `arquivo100MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-100M.png|alttext = Transferência do arquivo de 100 MB]]
+
+Velocidade de transferência: 103,07 MB/s\
+Tempo de execução do comando: 983 ms
+
+### `arquivo1000MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-1000M.png|alttext = Transferência do arquivo de 1000 MB]]
+
+Velocidade de transferência: 98,18 MB/s\
+Tempo de execução do comando: 10,575 s
+
+### `arquivo5000MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-5000M.png|alttext = Transferência do arquivo de 5000 MB]]
+
+Velocidade de transferência: 88,38 MB/s\
+Tempo de execução do comando: 54,038 s
+
+### `arquivo10000MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-10000M.png|alttext = Transferência do arquivo de 10000 MB]]
+
+Velocidade de transferência: 88,29 MB/s\
+Tempo de execução do comando: 108,082 s
