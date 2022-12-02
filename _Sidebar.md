@@ -28,9 +28,11 @@
 
 * **[📊 Relatório de testes](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes)**
   * **[Cópia de arquivos entre `servidor` e `cliente`](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#c%C3%B3pia-de-arquivos-entre-servidor-e-cliente)**
-      * **[Conexão cabeada GbE (10/100/1000)](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#conex%C3%A3o-cabeada-gbe-101001000)**
-      * **[Conexão Wi-Fi 5GHz](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#conex%C3%A3o-wi-fi-5ghz)**
-      * **[Conexão Wi-Fi 2.4GHz](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#conex%C3%A3o-wi-fi-24ghz)**
+      * **[Testes de transferência via conexão Wi-Fi 4 (2.4 GHz)](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#testes-de-transfer%C3%AAncia-via-conex%C3%A3o-wi-fi-4-24-ghz)**
+      * **[Testes de transferência via conexão Wi-Fi (5.0 GHz)](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#testes-de-transfer%C3%AAncia-via-conex%C3%A3o-wi-fi-50-ghz)**
+      * **[Testes de transferência via conexão cabeada Gigabit e cabo Cat5](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#testes-de-transfer%C3%AAncia-via-conex%C3%A3o-cabeada-gigabit-e-cabo-cat5)**
+      * **[Em resumo...](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%93%8A-Relat%C3%B3rio-de-testes#em-resumo)**
+
 
 * **[]()**
   * **[ ]()**
