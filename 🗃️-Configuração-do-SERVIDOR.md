@@ -40,11 +40,11 @@ Você deve obter esta saída no terminal:
 
 > Ao abrir o arquivo você verá comentários mostrando a estrutura geral de cada linha de configuração. A sintaxe é a seguinte:
 > 
-> `directory_to_share`    `client`(`share_option1`,`...`,`share_optionN`)
+> `diretório_a_ser_compartilhado`    `cliente`(`opção_de_compartilhamento_1`,`opção_de_compartilhamento_2`,`opção_de_compartilhamento_3`,`...`,`opção_de_compartilhamento_N`)
 
 **Crie uma linha para cada um dos diretórios que planeja compartilhar. Certifique-se de trocar o espaço reservado `cliente_ip` pelo endereço IP correspondente ao `cliente`:**
 
-    /intranet `cliente_ip`(rw,sync,no_subtree_check,no_root_squash)
+    /intranet ip_cliente (rw,sync,no_subtree_check,no_root_squash)
 
 > Quando terminar de fazer as alterações no arquivo, salve com `CTRL + O` e feche com `CTRL + X`.
  
