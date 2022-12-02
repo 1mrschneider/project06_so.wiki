@@ -11,7 +11,9 @@ Para o teste de transferência de arquivo entre os computadores, foram criados a
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-gerando_arquivos_dd.png|alttext=Geração de arquivos de tamanhos pré-determinados]]
 
-Uma distinção importante a ser esclarecida: quando nos referimos a unidades de armazenamento, normalmente pensamos nas suas capacidades como as unidades com potência de base 2, onde 1 kilobyte representa 1024 bytes, 1 megabyte representa 1024 kilobytes e assim sucessivamente.
+## Diferença de nomenclatura
+
+Antes de prosseguirmos com o resultado dos testes, uma importante diferença de padrões deve ser mencionada: quando nos referimos a unidades de armazenamento, normalmente pensamos nas suas capacidades como as unidades com potência de base 2, onde 1 kilobyte representa 1024 bytes, 1 megabyte representa 1024 kilobytes e assim sucessivamente.
 
 No entanto, os prefixos desse padrão estavam em desacordo com os `prefixos decimais` que já eram padronizados pelo **Sistema Internacional de Unidades** (SI), onde os prefixos kilo, mega, giga (e demais prefixos) são utilizados para denominar potências de base 10.
 
@@ -37,13 +39,13 @@ A diferença entre 1000 e 1024 parece irrisória, mas quando falamos de arquivos
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Miscel%C3%A2nea/512%20GB%20SSD.png|alttext = Informações do SSD do servidor]]
 
-Como podemos ver na foto acima, o SSD do computador `servidor` possui `512,11 GB` de capacidade. No prefixo binário, são `476,94 GiB`, uma diferença de `~ 7,37%`. O Windows, que por razões históricas usa o prefixo decimal para capacidades que estão em binário, nos informa que o mesmo SSD possui `476,94 GB`.
+Como podemos ver na foto acima, o SSD do computador `servidor` possui `512,11 GB` de capacidade. No prefixo binário, são `476,939 GiB`, uma diferença de `~ 7,37%`. O Windows, por razões históricas, ainda utiliza os prefixos decimais para denotar capacidades em binário. Caso o leitor queira reproduzir os testes por conta própria, deve atentar-se a esse detalhe.
 
-[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Miscel%C3%A2nea/disco%20windows.png|alttext = Windows usando unidade incorreta]]
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Miscel%C3%A2nea/512%20GB%20SSD%20-%20Windows.png|alttext = Windows usando unidade incorreta]]
 
-Da mesma forma, os arquivos usados para os testes são:
+Assim sendo, os arquivos usados para os testes são:
 
-| Arquivo        | Tamanho (bytes) | Tamanho (abv) | Tamanho (binário) |
+| Arquivo        | Bytes | Tamanho (prefixo decimal) | Tamanho (prefixo binário) |
 |----------------|-----------------|---------------|-------------------|
 | arquivo1MB     | 1.000.000       | 1 MB          | 976,562 KiB       |
 | arquivo10MB    | 10.000.000      | 10 MB         | 9,536 MiB         |
