@@ -179,7 +179,7 @@ Tempo de execução do comando: 354,963 s
 
 Em síntese,
 
-| Arquivo        | Tamanho (MB) | Velocidade (MB/s) - Wi-Fi 2.4 GHz | Tempo (s) - Wi-Fi 2.4 GHz |
+| Arquivo        | Tamanho (MB) | Velocidade (MB/s) - Wi-Fi 5.0 GHz | Tempo (s) - Wi-Fi 5.0 GHz |
 |----------------|--------------|-----------------------------------|---------------------------|
 | arquivo1MB     | 1            | 32,94                             | 0,423                     |
 | arquivo10MB    | 10           | 28,46                              | 0,413                     |
@@ -262,8 +262,8 @@ Em síntese,
 
 Em suma: quando os objetivos são estabilidade, confiabilidade e velocidade, o bom e velho cabo ainda é a melhor opção.
 
-As redes Gigabit possuem um limite máximo teórico de 1000 Mbps, mas na prática ficam por volta de 930 Mbps. O HDD do computador `cliente` está praticamente sendo utilizado ao seu máximo, operando bem próximo das capacidades máximas da rede.
+As redes Gigabit possuem um limite máximo teórico de 1000 Mbps, mas na prática, operam ao seu máximo por volta de 930 Mbps. O HDD do computador `cliente` está praticamente sendo utilizado ao seu máximo, operando bem próximo das capacidades máximas da rede.
 
-Curiosamente, testamos o computador `servidor` como `cliente` em outra configuração e, nos arquivos de 5000 MB e 10000 MB, ele se saiu **muito inferior** ao HDD, mostrando impossibilidade do SSD de conseguir manter as suas velocidades de escrita em grandes transferências sequenciais.
+Curiosamente, testamos o computador `servidor` como `cliente` em outra configuração e, nos arquivos de `5000 MB` e 10000 MB, ele se saiu **inferior** ao HDD do notebook `cliente` original, com velocidades médias de `53,28 MB/s` e `52,27 MB/s`, respectivamente, mostrando impossibilidade do SSD de conseguir manter as suas velocidades de escrita em grandes transferências sequenciais.
 
 
