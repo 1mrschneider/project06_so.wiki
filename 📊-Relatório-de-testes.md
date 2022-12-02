@@ -57,7 +57,7 @@ Assim sendo, os arquivos usados para os testes são:
 
 ## Testes de transferência via conexão Wi-Fi 4 (2.4 GHz)
 
-Começando os testes com a mais lenta das três conexões.
+Começando a bateria de testes com a mais lenta das possibilidades.
 
 ### `arquivo1MB`:
 
@@ -107,6 +107,22 @@ Tempo de execução do comando: 530,393 s
 
 Velocidade de transferência: 10,50 MB/s\
 Tempo de execução do comando: 908,416 s
+
+Em síntese,
+
+| Arquivo        | Tamanho (MB) | Velocidade (MB/s) - Wi-Fi 2.4 GHz | Tempo (s) - Wi-Fi 2.4 GHz |
+|----------------|--------------|-----------------------------------|---------------------------|
+| arquivo1MB     | 1            | 13,18                             | 0,177                     |
+| arquivo10MB    | 10           | 8,99                              | 1,170                     |
+| arquivo50MB    | 50           | 9,24                              | 5,302                     |
+| arquivo100MB   | 100          | 8,62                              | 11,384                    |
+| arquivo1000MB  | 1000         | 7,44                              | 128,246                   |
+| arquivo5000MB  | 5000         | 9                                 | 530,393                   |
+| arquivo10000MB | 10000        | 10,50                             | 908,416                   |
+
+Entre a menor e a maior das velocidades, observamos uma diferença de `77%` a mais para a maior velocidade em relação à menor. Sabendo que nem o armazenamento do servidor e nem o do cliente poderiam ter sido os responsáveis por tanta diferença, concluímos que esse padrão de Wi-Fi é relativamente instável e com muitas variáveis que interferem bastante no desempenho: o fato de a frequência de 2.4 GHz ser bastante poluída por redes Wi-Fi vizinhas já que é o padrão mais comum e barato de ser implementado, a largura do canal de operação (20 ou 40 MHz), a placa de wi-fi, e tantas outras. Passamos longe de chegar ao limite teórico do roteador nesse Wi-Fi, que a fabricante afirma ser de 300 Mbps - e que provavelmente só é atingido em condições ideais de laboratório.
+
+Obviamente, **para um uso casual, essas velocidades são suficientes**. A menor velocidade observada seria equivalente a uma conexão de aproximadamente 60 Mbps. E ele possui, sim, uma vantagem em relação ao padrão a seguir: o alcance.
 
 ## Testes de transferência via conexão Wi-Fi (5.0 GHz)
 
@@ -161,11 +177,27 @@ Tempo de execução do comando: 182,327 s
 Velocidade de transferência: 26,87 MB/s\
 Tempo de execução do comando: 354,963 s
 
-## Testes de transferência via conexão cabeada Gigabit e cabo Cat5
+Em síntese,
+
+| Arquivo        | Tamanho (MB) | Velocidade (MB/s) - Wi-Fi 2.4 GHz | Tempo (s) - Wi-Fi 2.4 GHz |
+|----------------|--------------|-----------------------------------|---------------------------|
+| arquivo1MB     | 1            | 32,94                             | 0,423                     |
+| arquivo10MB    | 10           | 28,46                              | 0,413                     |
+| arquivo50MB    | 50           | 29,58                              | 2,008                     |
+| arquivo100MB   | 100          | 28,23                              | 3,456                    |
+| arquivo1000MB  | 1000         | 28,97                              | 32,992                   |
+| arquivo5000MB  | 5000         | 26,39                                | 182,327                   |
+| arquivo10000MB | 10000        | 26,87                             | 354,963                   |
+
+Aqui, já observamos uma média de velocidade aproximadamente `3 vezes superior` ao padrão de wi-fi testado anteriormente. Também temos um caso inusitado onde o arquivo de 1 MB demorou pouco mais do que o arquivo de 10 MB - obviamente, pelas velocidades, essa pequena variação é observada pela execução do comando em si, e não pela transferência.
+
+Não só a velocidade - a estabilidade também é maior. A frequência maior não só permite menos interferências como é menos poluída. A velocidade mais alta é apenas `~ 24,8%` maior do que a menor, um contraste bem grande com a anterior.
+
+Essa velocidade, no entanto, tem um preço. O alcance deste padrão de wi-fi não chega tão longe comparado com o anterior.
 
 ## Testes de transferência via conexão cabeada Gigabit e cabo Cat5
 
-Por fim, os testes com a conexão cabeada
+Por fim, os testes com a conexão cabeada.
 
 ### `arquivo1MB`:
 
@@ -215,3 +247,23 @@ Tempo de execução do comando: 54,038 s
 
 Velocidade de transferência: 88,29 MB/s\
 Tempo de execução do comando: 108,082 s
+
+Em síntese,
+
+| Arquivo        | Tamanho (MB) | Velocidade (MB/s) - Rede cabeada Gigabit | Tempo (s) - Rede cabeada Gigabit |
+|----------------|--------------|-----------------------------------|---------------------------|
+| arquivo1MB     | 1            | 115,30                             | 0,209                     |
+| arquivo10MB    | 10           | 96,99                              | 0,159                     |
+| arquivo50MB    | 50           | 97,65                              | 0,547                     |
+| arquivo100MB   | 100          | 103,07                              | 0,983                    |
+| arquivo1000MB  | 1000         | 98,18                              | 10,575                   |
+| arquivo5000MB  | 5000         | 88,38                                | 54,038                   |
+| arquivo10000MB | 10000        | 88,29                             | 108,082                   |
+
+Em suma: quando os objetivos são estabilidade, confiabilidade e velocidade, o bom e velho cabo ainda é a melhor opção.
+
+As redes Gigabit possuem um limite máximo teórico de 1000 Mbps, mas na prática ficam por volta de 930 Mbps. O HDD do computador `cliente` está praticamente sendo utilizado ao seu máximo, operando bem próximo das capacidades máximas da rede.
+
+Curiosamente, testamos o computador `servidor` como `cliente` em outra configuração e, nos arquivos de 5000 MB e 10000 MB, ele se saiu **muito inferior** ao HDD, mostrando impossibilidade do SSD de conseguir manter as suas velocidades de escrita em grandes transferências sequenciais.
+
+
