@@ -124,7 +124,7 @@ Entre a menor e a maior das velocidades, observamos uma diferença de `77%` a ma
 
 Obviamente, **para um uso casual, essas velocidades são suficientes**. A menor velocidade observada seria equivalente a uma conexão de aproximadamente 60 Mbps. E ele possui, sim, uma vantagem em relação ao padrão a seguir: o alcance.
 
-## Testes de transferência via conexão Wi-Fi (5.0 GHz)
+## Testes de transferência via conexão Wi-Fi 5 (5.0 GHz)
 
 Seguindo os testes com o padrão mais recente de Wi-Fi:
 
