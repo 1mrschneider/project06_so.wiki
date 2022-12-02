@@ -3,13 +3,15 @@
 ### NOTA: Todos os arquivos utilizados nos testes encontram-se no diretório `/project06_so/Arquivos/` deste repositório. 
 > ### Você pode acessá-los clicando [aqui](https://github.com/1mrschneider/project06_so/tree/main/Arquivos).
 
-Os testes a seguir foram realizados com o computador `cliente` em três condições diferentes de rede: wi-fi 4 (2.4 GHz), wi-fi 5 (5.0 GHz) e conexão cabeada. Ambos os computadores `cliente` e `servidor` estão conectados ao mesmo roteador, e muito próximos a ele, para garantir a maior força possível de sinal de wi-fi.
+Os testes a seguir foram realizados com o computador `cliente` em três condições diferentes de rede: wi-fi 4 (2.4 GHz), wi-fi 5 (5.0 GHz) e conexão cabeada. Ambos os computadores `cliente` e `servidor` estão conectados ao mesmo roteador, e muito próximos a ele, para garantir a maior força possível de sinal de wi-fi nos dois primeiros testes.
 
-Para o teste de transferência de arquivo entre os computadores, foram utilizados arquivos dos seguintes tamanhos: 1 MB, 10 MB, 50 MB, 100 MB, 1 GB (1000 MB), 5 GB (5000 MB) e 10 GB (10000 MB). São arquivos de tamanho pré-determinado, cujo conteúdo é aleatório. Eles foram gerados com o seguinte comando:
+Para o teste de transferência de arquivo entre os computadores, foram criados arquivos de tamanho pré-determinado, cujo conteúdo é aleatório. Como podemos ver na foto logo abaixo, eles foram gerados com o seguinte comando:
 
-`dd if=/dev/urandom of=pastadestino bs=1000000 count=tamanhodesejado`.
+`dd if=/dev/urandom of=pastadestino bs=1000000 count=tamanhodesejado`
 
-Uma distinção importante a ser esclarecida: quando nos referimos a unidades de armazenamento, normalmente pensamos nas suas capacidades como as unidades com potência de base 2, onde 1 kilobyte representa 1024 bytes, 1 megabyte representa 1024 kilobytes, e assim sucessivamente. Essa é a notação utilizada até hoje pelo Windows.
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Servidor%20(PC)/pc-gerando_arquivos_dd.png|alttext=Geração de arquivos de tamanhos pré-determinados]]
+
+Uma distinção importante a ser esclarecida: quando nos referimos a unidades de armazenamento, normalmente pensamos nas suas capacidades como as unidades com potência de base 2, onde 1 kilobyte representa 1024 bytes, 1 megabyte representa 1024 kilobytes e assim sucessivamente.
 
 No entanto, os prefixos desse padrão estavam em desacordo com os `prefixos decimais` que já eram padronizados pelo **Sistema Internacional de Unidades** (SI), onde os prefixos kilo, mega, giga (e demais prefixos) são utilizados para denominar potências de base 10.
 
@@ -21,7 +23,7 @@ No entanto, os prefixos desse padrão estavam em desacordo com os `prefixos deci
 | 1000<sup>4</sup>  | TB (terabyte) |
 | 1000<sup>5</sup>  | PB (petabyte) |
 
-Pensando nisso, a **Comissão Eletrotécnica Internacional** (IEC) elaborou os **prefixos binários**, reconhecido por vários órgãos internacionais e também usado até hoje. 
+Pensando nisso, a **Comissão Eletrotécnica Internacional** (IEC) elaborou os `prefixos binários`, reconhecido por vários órgãos internacionais e também usado até hoje. 
 
 | Binário| IEC            |
 |---------|---------------|
@@ -31,10 +33,30 @@ Pensando nisso, a **Comissão Eletrotécnica Internacional** (IEC) elaborou os *
 | 1024<sup>4</sup>  | TiB (tebibyte) |
 | 1024<sup>5</sup>  | PiB (pebibyte) |
 
-Apesar de a diferença entre 1000 e 1024 parecer irrisória, quando falamos de arquivos grandes o suficiente, essa diferença passa a ser bastante significativa. 
+A diferença entre 1000 e 1024 parece irrisória, mas quando falamos de arquivos grandes o suficiente, essa diferença passa a ser bastante significativa.
 
-### Conexão cabeada GbE (10/100/1000)
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Miscel%C3%A2nea/512%20GB%20SSD.png|alttext = Informações do SSD do servidor]]
+
+Como podemos ver na foto acima, o SSD do computador `servidor` possui `512,11 GB` de capacidade. No prefixo binário, são `476,94 GiB`, uma diferença de `~ 7,37%`. O Windows, que por razões históricas usa o prefixo decimal para capacidades que estão em binário, nos informa que o mesmo SSD possui `476,94 GB`.
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Miscel%C3%A2nea/disco%20windows.png|alttext = Windows usando unidade incorreta]]
+
+Da mesma forma, os arquivos usados para os testes são:
+
+| Arquivo        | Tamanho (bytes) | Tamanho (abv) | Tamanho (binário) |
+|----------------|-----------------|---------------|-------------------|
+| arquivo1MB     | 1.000.000       | 1 MB          | 976,562 KiB       |
+| arquivo10MB    | 10.000.000      | 10 MB         | 9,536 MiB         |
+| arquivo50MB    | 50.000.000      | 50 MB         | 47,683 MiB        |
+| arquivo100MB   | 100.000.000     | 100 MB        | 95,367 MiB        |
+| arquivo1000MB  | 1.000.000.000   | 1 GB          | 953,674 MiB       |
+| arquivo5000MB  | 5.000.000.000   | 5 GB          | 4,656 GiB         |
+| arquivo10000MB | 10.000.000.000  | 10 GB         | 9,313 GiB         |
+
+### Conexão Wi-Fi 2.4GHz
 
 ### Conexão Wi-Fi 5GHz
 
-### Conexão Wi-Fi 2.4GHz
+### Conexão cabeada GbE (10/100/1000)
+
+
