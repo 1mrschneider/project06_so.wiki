@@ -63,50 +63,50 @@ Começando a bateria de testes com a mais lenta das possibilidades.
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-1M.png|alttext = Transferência do arquivo de 1 MB]]
 
-Velocidade de transferência: 13,18 MB/s\
-Tempo de execução do comando: 177 ms
+Velocidade de transferência: `13,18 MB/s`\
+Tempo de execução do comando: `177 ms`
 
 ### `arquivo10MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-10M.png|alttext = Transferência do arquivo de 10 MB]]
 
-Velocidade de transferência: 8,99 MB/s\
-Tempo de execução do comando: 1,170 s
+Velocidade de transferência: `8,99 MB/s`\
+Tempo de execução do comando: `1,170 s`
 
 ### `arquivo50MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-50M.png|alttext = Transferência do arquivo de 50 MB]]
 
-Velocidade de transferência: 9,24 MB/s\
-Tempo de execução do comando: 5,302 s
+Velocidade de transferência: `9,24 MB/s`\
+Tempo de execução do comando: `5,302 s`
 
 ### `arquivo100MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-100M.png|alttext = Transferência do arquivo de 100 MB]]
 
-Velocidade de transferência: 8,62 MB/s\
-Tempo de execução do comando: 11,384 s
+Velocidade de transferência: `8,62 MB/s`\
+Tempo de execução do comando: `11,384 s`
 
 ### `arquivo1000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-1000M.png|alttext = Transferência do arquivo de 1000 MB]]
 
-Velocidade de transferência: 7,44 MB/s\
-Tempo de execução do comando: 128,246 s
+Velocidade de transferência: `7,44 MB/s`\
+Tempo de execução do comando: `128,246 s`
 
 ### `arquivo5000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-5000M.png|alttext = Transferência do arquivo de 5000 MB]]
 
-Velocidade de transferência: 9 MB/s\
-Tempo de execução do comando: 530,393 s
+Velocidade de transferência: `9 MB/s`\
+Tempo de execução do comando: `530,393 s`
 
 ### `arquivo10000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-10000M.png|alttext = Transferência do arquivo de 10000 MB]]
 
-Velocidade de transferência: 10,50 MB/s\
-Tempo de execução do comando: 908,416 s
+Velocidade de transferência: `10,50 MB/s`\
+Tempo de execução do comando: `908,416 s`
 
 Em síntese,
 
@@ -120,7 +120,7 @@ Em síntese,
 | arquivo5000MB  | 5000         | 9                                 | 530,393                   |
 | arquivo10000MB | 10000        | 10,50                             | 908,416                   |
 
-Entre a menor e a maior das velocidades, observamos uma diferença de `77%` a mais para a maior velocidade em relação à menor. Sabendo que nem o armazenamento do servidor e nem o do cliente poderiam ter sido os responsáveis por tanta diferença, concluímos que esse padrão de Wi-Fi é relativamente instável e com muitas variáveis que interferem bastante no desempenho: o fato de a frequência de 2.4 GHz ser bastante poluída por redes Wi-Fi vizinhas já que é o padrão mais comum e barato de ser implementado, a largura do canal de operação (20 ou 40 MHz), a placa de wi-fi, e tantas outras. Passamos longe de chegar ao limite teórico do roteador nesse Wi-Fi, que a fabricante afirma ser de 300 Mbps - e que provavelmente só é atingido em condições ideais de laboratório.
+Entre a menor e a maior das velocidades, observamos uma diferença de `77%` a mais para a maior velocidade em relação à menor. Sabendo que nem o armazenamento do servidor e nem o do cliente poderiam ter sido os responsáveis por tanta diferença, concluímos que esse padrão de Wi-Fi é relativamente instável e com muitas variáveis que interferem bastante no desempenho: o fato de a frequência de 2.4 GHz ser bastante poluída por redes Wi-Fi vizinhas já que é o padrão mais comum e barato de ser implementado, a largura do canal de operação (20 ou 40 MHz), a placa de wi-fi, e tantas outras. Passamos longe de chegar ao limite teórico do roteador nesse Wi-Fi, que a fabricante afirma ser de `300 Mbps` - e que provavelmente **só é atingido em condições ideais de laboratório**.
 
 Obviamente, **para um uso casual, essas velocidades são suficientes**. A menor velocidade observada seria equivalente a uma conexão de aproximadamente 60 Mbps. E ele possui, sim, uma vantagem em relação ao padrão a seguir: o alcance.
 
@@ -132,50 +132,50 @@ Seguindo os testes com o padrão mais recente de Wi-Fi:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-1M.png|alttext = Transferência do arquivo de 1 MB]]
 
-Velocidade de transferência: 32,94 MB/s\
-Tempo de execução do comando: 423 ms
+Velocidade de transferência: `32,94 MB/s`\
+Tempo de execução do comando: `423 ms`
 
 ### `arquivo10MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-10M.png|alttext = Transferência do arquivo de 10 MB]]
 
-Velocidade de transferência: 28,46 MB/s\
-Tempo de execução do comando: 413 ms
+Velocidade de transferência: `28,46 MB/s`\
+Tempo de execução do comando: `413 ms`
 
 ### `arquivo50MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-50M.png|alttext = Transferência do arquivo de 50 MB]]
 
-Velocidade de transferência: 29,58 MB/s\
-Tempo de execução do comando: 2,008 s
+Velocidade de transferência: `29,58 MB/s`\
+Tempo de execução do comando: `2,008 s`
 
 ### `arquivo100MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-100M.png|alttext = Transferência do arquivo de 100 MB]]
 
-Velocidade de transferência: 28,23 MB/s\
-Tempo de execução do comando: 3,456 s
+Velocidade de transferência: `28,23 MB/s`\
+Tempo de execução do comando: `3,456 s`
 
 ### `arquivo1000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-1000M.png|alttext = Transferência do arquivo de 1000 MB]]
 
-Velocidade de transferência: 28,97 MB/s\
-Tempo de execução do comando: 32,992 s
+Velocidade de transferência: `28,97 MB/s`\
+Tempo de execução do comando: `32,992 s`
 
 ### `arquivo5000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-5000M.png|alttext = Transferência do arquivo de 5000 MB]]
 
-Velocidade de transferência: 26,39 MB/s\
-Tempo de execução do comando: 182,327 s
+Velocidade de transferência: `26,39 MB/s`\
+Tempo de execução do comando: `182,327 s`
 
 ### `arquivo10000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-10000M.png|alttext = Transferência do arquivo de 10000 MB]]
 
-Velocidade de transferência: 26,87 MB/s\
-Tempo de execução do comando: 354,963 s
+Velocidade de transferência: `26,87 MB/s`\
+Tempo de execução do comando: `354,963 s`
 
 Em síntese,
 
@@ -203,50 +203,50 @@ Por fim, os testes com a conexão cabeada.
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-1M.png|alttext = Transferência do arquivo de 1 MB]]
 
-Velocidade de transferência: 115,30 MB/s\
-Tempo de execução do comando: 209 ms
+Velocidade de transferência: `115,30 MB/s`\
+Tempo de execução do comando: `209 ms`
 
 ### `arquivo10MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-10M.png|alttext = Transferência do arquivo de 10 MB]]
 
-Velocidade de transferência: 96,99 MB/s\
-Tempo de execução do comando: 159 ms
+Velocidade de transferência: `96,99 MB/s`\
+Tempo de execução do comando: `159 ms`
 
 ### `arquivo50MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-50M.png|alttext = Transferência do arquivo de 50 MB]]
 
-Velocidade de transferência: 97,65 MB/s\
-Tempo de execução do comando: 547 ms
+Velocidade de transferência: `97,65 MB/s`\
+Tempo de execução do comando: `547 ms`
 
 ### `arquivo100MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-100M.png|alttext = Transferência do arquivo de 100 MB]]
 
-Velocidade de transferência: 103,07 MB/s\
-Tempo de execução do comando: 983 ms
+Velocidade de transferência: `103,07 MB/s`\
+Tempo de execução do comando: `983 ms`
 
 ### `arquivo1000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-1000M.png|alttext = Transferência do arquivo de 1000 MB]]
 
-Velocidade de transferência: 98,18 MB/s\
-Tempo de execução do comando: 10,575 s
+Velocidade de transferência: `98,18 MB/s`\
+Tempo de execução do comando: `10,575 s`
 
 ### `arquivo5000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-5000M.png|alttext = Transferência do arquivo de 5000 MB]]
 
-Velocidade de transferência: 88,38 MB/s\
-Tempo de execução do comando: 54,038 s
+Velocidade de transferência: `88,38 MB/s`\
+Tempo de execução do comando: `54,038 s`
 
 ### `arquivo10000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Gigabit%20Ethernet/cabo-10000M.png|alttext = Transferência do arquivo de 10000 MB]]
 
-Velocidade de transferência: 88,29 MB/s\
-Tempo de execução do comando: 108,082 s
+Velocidade de transferência: `88,29 MB/s`\
+Tempo de execução do comando: `108,082 s`
 
 Em síntese,
 
@@ -260,10 +260,18 @@ Em síntese,
 | arquivo5000MB  | 5000         | 88,38                                | 54,038                   |
 | arquivo10000MB | 10000        | 88,29                             | 108,082                   |
 
-Em suma: quando os objetivos são estabilidade, confiabilidade e velocidade, o bom e velho cabo ainda é a melhor opção.
+Em suma: quando os objetivos são estabilidade, confiabilidade e velocidade, **o bom e velho cabo ainda é a melhor opção**.
 
-As redes Gigabit possuem um limite máximo teórico de 1000 Mbps, mas na prática, operam ao seu máximo por volta de 930 Mbps. O HDD do computador `cliente` está praticamente sendo utilizado ao seu máximo, operando bem próximo das capacidades máximas da rede.
+As redes Gigabit possuem um limite máximo teórico de `1000 Mbps`, mas na prática, operam ao seu máximo por volta de `930 Mbps`. O HDD do computador `cliente` está praticamente sendo utilizado ao seu máximo, operando bem próximo das capacidades máximas da rede.
 
-Curiosamente, testamos o computador `servidor` como `cliente` em outra configuração e, nos arquivos de `5000 MB` e 10000 MB, ele se saiu **inferior** ao HDD do notebook `cliente` original, com velocidades médias de `53,28 MB/s` e `52,27 MB/s`, respectivamente, mostrando impossibilidade do SSD de conseguir manter as suas velocidades de escrita em grandes transferências sequenciais.
+Curiosamente, testamos o computador `servidor` como `cliente` em outra configuração e, nos arquivos de `5000 MB` e `10000 MB`, ele se saiu **inferior** ao HDD do notebook `cliente` original, com velocidades médias de `53,28 MB/s` e `52,27 MB/s`, respectivamente, mostrando impossibilidade do SSD de conseguir manter as suas velocidades de escrita em grandes transferências sequenciais.
 
+## Em resumo...
 
+Comparando o `tempo` de transferência das três interfaces diferentes:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Miscel%C3%A2nea/grafico-tempoarquivo.svg]]
+
+Comparando a `velocidade média` da transferência das três interfaces diferentes:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Miscel%C3%A2nea/grafico-velocidadearquivo.svg]]
