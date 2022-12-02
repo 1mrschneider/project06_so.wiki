@@ -55,7 +55,7 @@ Assim sendo, os arquivos usados para os testes são:
 | arquivo5000MB  | 5.000.000.000   | 5 GB          | 4,656 GiB         |
 | arquivo10000MB | 10.000.000.000  | 10 GB         | 9,313 GiB         |
 
-## Testes de transferência via conexão Wi-Fi 2.4GHz
+## Testes de transferência via conexão Wi-Fi 4 (2.4 GHz)
 
 Começando os testes com a mais lenta das três conexões.
 
@@ -63,54 +63,105 @@ Começando os testes com a mais lenta das três conexões.
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-1M.png|alttext = Transferência do arquivo de 1 MB]]
 
-Velocidade de transferência: 13,18 MB/s
+Velocidade de transferência: 13,18 MB/s\
 Tempo de execução do comando: 177 ms
 
 ### `arquivo10MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-10M.png|alttext = Transferência do arquivo de 10 MB]]
 
-Velocidade de transferência: 8,99 MB/s
+Velocidade de transferência: 8,99 MB/s\
 Tempo de execução do comando: 1,170 s
 
 ### `arquivo50MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-50M.png|alttext = Transferência do arquivo de 50 MB]]
 
-Velocidade de transferência: 9,24 MB/s
+Velocidade de transferência: 9,24 MB/s\
 Tempo de execução do comando: 5,302 s
 
 ### `arquivo100MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-100M.png|alttext = Transferência do arquivo de 100 MB]]
 
-Velocidade de transferência: 8,62 MB/s
+Velocidade de transferência: 8,62 MB/s\
 Tempo de execução do comando: 11,384 s
 
 ### `arquivo1000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-1000M.png|alttext = Transferência do arquivo de 1000 MB]]
 
-Velocidade de transferência: 7,44 MB/s
+Velocidade de transferência: 7,44 MB/s\
 Tempo de execução do comando: 128,246 s
 
 ### `arquivo5000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-5000M.png|alttext = Transferência do arquivo de 5000 MB]]
 
-Velocidade de transferência: 9 MB/s
+Velocidade de transferência: 9 MB/s\
 Tempo de execução do comando: 530,393 s
 
 ### `arquivo10000MB`:
 
 [[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%202.4%20GHz/wifi24-10000M.png|alttext = Transferência do arquivo de 10000 MB]]
 
-Velocidade de transferência: 10,50 MB/s
+Velocidade de transferência: 10,50 MB/s\
 Tempo de execução do comando: 908,416 s
 
 
-### Conexão Wi-Fi 5GHz
+## Testes de transferência via conexão Wi-Fi (5.0 GHz)
 
-### Conexão cabeada GbE (10/100/1000)
+Seguindo os testes com o padrão mais recente de Wi-Fi:
 
+### `arquivo1MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-1M.png|alttext = Transferência do arquivo de 1 MB]]
+
+Velocidade de transferência: 32,94 MB/s\
+Tempo de execução do comando: 423 ms
+
+### `arquivo10MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-10M.png|alttext = Transferência do arquivo de 10 MB]]
+
+Velocidade de transferência: 28,46 MB/s\
+Tempo de execução do comando: 413 ms
+
+### `arquivo50MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-50M.png|alttext = Transferência do arquivo de 50 MB]]
+
+Velocidade de transferência: 29,58 MB/s\
+Tempo de execução do comando: 2,008 s
+
+### `arquivo100MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-100M.png|alttext = Transferência do arquivo de 100 MB]]
+
+Velocidade de transferência: 28,23 MB/s\
+Tempo de execução do comando: 3,456 s
+
+### `arquivo1000MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-1000M.png|alttext = Transferência do arquivo de 1000 MB]]
+
+Velocidade de transferência: 28,97 MB/s\
+Tempo de execução do comando: 32,992 s
+
+### `arquivo5000MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-5000M.png|alttext = Transferência do arquivo de 5000 MB]]
+
+Velocidade de transferência: 26,39 MB/s\
+Tempo de execução do comando: 182,327 s
+
+### `arquivo10000MB`:
+
+[[https://github.com/1mrschneider/project06_so/blob/main/Assets/Cliente%20(Notebook)/Wi-fi%205.0%20GHz/wifi50-10000M.png|alttext = Transferência do arquivo de 10000 MB]]
+
+Velocidade de transferência: 26,87 MB/s\
+Tempo de execução do comando: 354,963 s
+
+
+##Testes de transferência via conexão cabeada Gigabit e cabo Cat5
 
