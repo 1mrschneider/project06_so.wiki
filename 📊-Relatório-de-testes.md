@@ -1,6 +1,8 @@
 # Cópia de arquivos entre `servidor` e `cliente`
-### As especificações do hardware utilizado durante os testes estão listadas [aqui](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto).
-### NOTA: Todos os arquivos utilizados nos testes encontram-se [neste diretório compartilhado do OneDrive](https://1drv.ms/u/s!AqeO3WeX4Z06g5ZRGKZw4i0SqIBDqw).
+
+> ### Todos os arquivos utilizados nos testes encontram-se [neste diretório compartilhado do OneDrive](https://1drv.ms/u/s!AqeO3WeX4Z06g5ZRGKZw4i0SqIBDqw).
+
+> ### As especificações do hardware utilizado durante os testes estão listadas [aqui](https://github.com/1mrschneider/project06_so/wiki/%F0%9F%92%BB-Hardware-utilizado-no-projeto).
 
 Os testes a seguir foram realizados com o computador `cliente` em três condições diferentes de rede: wi-fi 4 (2.4 GHz), wi-fi 5 (5.0 GHz) e conexão cabeada. Ambos os computadores `cliente` e `servidor` estão conectados ao mesmo roteador, e muito próximos a ele, para garantir a maior força possível de sinal de wi-fi nos dois primeiros testes.
 
